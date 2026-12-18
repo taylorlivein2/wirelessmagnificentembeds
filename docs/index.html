@@ -272,7 +272,7 @@ async function main() {
 
     // Create a "Fave Artists Revisited" playlist
     let faveArtistsRevisited = [];
-    /*for (const artist of artists) {
+    for (const artist of artists) {
       let data = await safeFetch("https://api.spotify.com/v1/artists/"+artist.id+"/top-tracks?market=GB", "GET", null, options);
       let OnlyTHEIRTopTracks = data.tracks.filter(x => x!=null && x.artists!=null && x.artists.length>0 && x.artists[0].id==artist.id);
       if (OnlyTHEIRTopTracks.length == 0)
@@ -283,7 +283,7 @@ async function main() {
       {
         faveArtistsRevisited.push(OnlyTHEIRTopTracks[0]);
       }
-    }*/
+    }
 
     if (faveArtistsRevisited.length > 0)
     {
